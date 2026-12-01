@@ -1,10 +1,8 @@
-import { Posts } from "@/components/common/PostList";
-
-const App = async () => {
+const App = () => {
   return (
-    <main className="bg-content-background">
-      <Posts />
-    </main>
+    <div>
+      <h1>DEV活</h1>
+    </div>
   );
 };
 

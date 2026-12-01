@@ -3,7 +3,6 @@
 @import "shadcn/tailwind.css";
 
 @custom-variant dark (&:is(.dark *));
-@plugin "@tailwindcss/typography";
 
 body {
   background-image:
@@ -102,7 +101,6 @@ body {
   --sidebar-accent-foreground: oklch(22% 0.01 70);
   --sidebar-border: oklch(88% 0.012 76);
   --sidebar-ring: oklch(58% 0.01 70);
-  --bg-code: oklch(0.8214 0.0617 237.18);
 }
 
 .dark {
@@ -141,7 +139,6 @@ body {
   --sidebar-accent-foreground: oklch(0.985 0 0);
   --sidebar-border: oklch(1 0 0 / 10%);
   --sidebar-ring: oklch(0.556 0 0);
-  --bg-code: oklch(0.3793 0.0497 251.32/0.6);
 }
 
 @layer base {
@@ -153,61 +150,6 @@ body {
   }
   html {
     @apply font-sans;
-  }
-}
-
-@layer utilities {
-  .prose {
-    h1 {
-      @apply text-foreground border-b-3 pb-2 text-2xl md:text-4xl;
-    }
-    h2 {
-      @apply text-foreground border-b-foreground border-b-2 pb-2;
-    }
-    h3 {
-      @apply text-foreground border-l-foreground border-l-4 pl-3;
-    }
-    h4 {
-      @apply text-foreground border-b border-dashed font-semibold;
-    }
-    h5 {
-      @apply text-foreground text-sm font-medium;
-    }
-    hr {
-      @apply border-foreground/80;
-    }
-    code:not(pre code) {
-      @apply bg-(--bg-code) px-2 py-1 wrap-anywhere;
-    }
-    code:not(pre code)::before {
-      content: "";
-    }
-    code:not(pre code)::after {
-      content: "";
-    }
-    pre {
-      @apply wrap-break-word whitespace-pre-wrap;
-    }
-    blockquote {
-      @apply border-l-border text-muted-foreground border-l-4 pl-4 italic;
-    }
-    table {
-      @apply border-border block w-full overflow-x-auto border;
-      border-collapse: collapse;
-    }
-    thead {
-      @apply bg-card;
-    }
-    th,
-    td {
-      @apply border-border border px-3 py-2 text-left text-sm whitespace-nowrap;
-    }
-    th {
-      @apply text-foreground font-semibold;
-    }
-    tr:nth-child(even) td {
-      @apply bg-(--content-background);
-    }
   }
 }
 
