@@ -286,5 +286,5 @@ Tailwind では、次のクラスに対応します。
 - 詳細ページ(`/about` `/build` `/think` `/read`)の内部レイアウトは、各Issueで決めます。
   共通の前提は、この文書の色とタイポグラフィのトークンを使うことだけです。
 - ナビ、レイアウト、各コンポーネントのコードの変更は、別Issueで行います。
-- `sidebar-*`、`chart-*`、`--bg-code`、`--content-background` のトークンは、今回は変更していません。
+- `sidebar-*`、`chart-*`、`--content-background` のトークンは、今回は変更していません。
   記事機能と Sidebar の撤去(#124, #130)で、あわせて見直します。
