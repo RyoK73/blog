@@ -236,7 +236,8 @@ Tailwind では、次のクラスに対応します。
   `popover` は `card` と同じ色です。
 - **border-flow**: 既存のホバーアニメーションで、残します。
   枠の色は `--vivid` に追従するため、青になります。
-- 既存の `CustomCard`、`CustomTabs`、`CustomCategory`、`SidebarLayout` の撤去や再設計は、別Issue(#124, #130 など)で扱います。
+- 既存の `CustomCard` の撤去や再設計は、別Issue(#130 など)で扱います。
+  `CustomTabs`、`CustomCategory`、`SidebarLayout` は、#124 で撤去済みです。
 
 ## Do's and Don'ts
 
@@ -286,5 +287,5 @@ Tailwind では、次のクラスに対応します。
 - 詳細ページ(`/about` `/build` `/think` `/read`)の内部レイアウトは、各Issueで決めます。
   共通の前提は、この文書の色とタイポグラフィのトークンを使うことだけです。
 - ナビ、レイアウト、各コンポーネントのコードの変更は、別Issueで行います。
-- `sidebar-*`、`chart-*`、`--content-background` のトークンは、今回は変更していません。
-  記事機能と Sidebar の撤去(#124, #130)で、あわせて見直します。
+- `chart-*` と `--content-background` のトークンは、今回は変更していません。
+  `sidebar-*` のトークンは、Sidebar の撤去(#124)にあわせて削除済みです。

@@ -2,7 +2,6 @@ import Image from "next/image";
 import Link from "next/link";
 import localImage from "../../../public/topImage.png";
 import { SwitchTheme } from "@/components/common/SwitchTheme";
-import { CustomTabs } from "@/components/common/CustomTabs";
 import { CustomCard } from "./CustomCard";
 import { cn } from "@/lib/utils";
 
@@ -42,10 +41,6 @@ export const Header = ({ className }: { className?: string }) => {
         </Link>
       </CustomCard>
       <div className="flex justify-end">
-        <CustomTabs
-          navClassName="border-l"
-          linkClassName="hidden lg:flex lg:size-25"
-        />
         <SwitchTheme
           className={`text-vivid flex size-25 items-center justify-center border-transparent`}
         />
