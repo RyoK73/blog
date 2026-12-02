@@ -25,6 +25,7 @@ tags: [react, component, file-structure, next-js, design]
 **1コンポーネント1ファイル**を基本方針とする。
 
 判断基準：**「一方を変えるとき、もう一方も変える可能性が高いか？」**
+
 - Yes → まとめてもよい
 - No → 別ファイルにする
 

@@ -8,6 +8,8 @@ if (
   throw new Error("NEXT_PUBLIC_SITE_URL is required in production");
 }
 
-const nextConfig: NextConfig = {/* config options here */};
+const nextConfig: NextConfig = {
+  /* config options here */
+};
 
 export default nextConfig;

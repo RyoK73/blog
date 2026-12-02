@@ -15,7 +15,7 @@ export const Header = ({ className }: { className?: string }) => {
     >
       <CustomCard
         label="Top"
-        className="m-0 h-full w-auto bg-transparent border-transparent p-0"
+        className="m-0 h-full w-auto border-transparent bg-transparent p-0"
       >
         <Link
           href="/"

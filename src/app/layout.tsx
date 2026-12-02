@@ -41,7 +41,7 @@ export default async function RootLayout({
           storage="local"
         >
           <div className="mx-auto flex w-full max-w-6xl flex-col gap-5 p-5">
-            <Header className="h-25 sticky top-5 z-50" />
+            <Header className="sticky top-5 z-50 h-25" />
             <main className="min-w-0">{children}</main>
           </div>
         </ThemeProvider>
