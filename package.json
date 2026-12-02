@@ -6,7 +6,9 @@
     "dev": "(sleep 2 && xdg-open http://localhost:3000 &) ; next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "test": "vitest",
+    "test:remote": "vitest run --config vitest.remote.config.mts"
   },
   "dependencies": {
     "@teispace/next-themes": "^2.0.1",
