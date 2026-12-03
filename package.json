@@ -7,8 +7,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "test": "vitest",
-    "test:remote": "vitest run --config vitest.remote.config.mts"
+    "test": "vitest"
   },
   "dependencies": {
     "@teispace/next-themes": "^2.0.1",
